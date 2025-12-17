@@ -1,2 +1,3 @@
-# Chat-App
-My Chat App is a simple Flutter application built with Material Design. It features a clean AppBar with navigation support and a bottom navigation bar that provides quick access to core sections such as charts, search, and calls.
+Chat App Flutter Project
+
+Chat App is a beginner-friendly Flutter application built with Material Design using Android Studio. It features a modern AppBar and a customizable Bottom Navigation Bar to quickly switch between core sections such as charts, search, and call actions. This project is ideal as a foundation for expanding into a full messaging or social communication app in the future.
